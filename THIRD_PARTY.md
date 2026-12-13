@@ -6,7 +6,7 @@ Third-party terms apply separately. Open Settings → About in Luce to read the 
 
 | 组件 / Component | 用途 / Use | 许可与来源 / Terms and sources |
 | --- | --- | --- |
-| LibRaw 0.23 snapshot 202611 | RAW 解码 | CDDL 1.0 · [Exact unmodified upstream source](https://github.com/LibRaw/LibRaw/tree/c0775147f3f6b8f5d92b62daec04f195c227740b) · [Source archive with license](https://github.com/LibRaw/LibRaw/archive/c0775147f3f6b8f5d92b62daec04f195c227740b.zip) |
+| LibRaw 0.23 snapshot 202611 | RAW 解码 | LGPL 2.1 · [Exact unmodified upstream source](https://github.com/LibRaw/LibRaw/tree/c0775147f3f6b8f5d92b62daec04f195c227740b) · [Source archive with license](https://github.com/LibRaw/LibRaw/archive/c0775147f3f6b8f5d92b62daec04f195c227740b.zip) |
 | libjpeg-turbo 3.2.1 | JPEG 编码 | IJG and modified BSD · [Upstream](https://github.com/libjpeg-turbo/libjpeg-turbo/releases/tag/3.2.1) |
 | Compact ICC Profiles | 色彩空间转换 | CC0 · [Clinton Ingram](https://github.com/saucecontrol/Compact-ICC-Profiles/tree/bdd8466) |
 | Lucide | 界面图标 | ISC / MIT · [Lucide](https://lucide.dev/) |

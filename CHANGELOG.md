@@ -2,6 +2,15 @@
 
 [返回下载页](README.md)　·　[全部发布](https://github.com/KyleFankx/Luce-Releases/releases)
 
+## [1.6.0](https://github.com/KyleFankx/Luce-Releases/releases/tag/v1.6.0) · 2026-12-13
+
+- 修复胶片带快速滚动时丢步、反向回弹和高 DPI 下自动跳回选中照片的问题。
+- 「按星级分组」移到顶栏 HDR 右侧，保留 Ctrl+Shift+G。F5 提示改为「播放或暂停照片」。
+- 设置 → 关于可开启自动更新。默认关闭，签名和文件校验通过后在正常退出时更新。
+- 本版原创代码按 GPL-3.0-only 发布。[查看源码和构建说明](https://github.com/KyleFankx/Luce/tree/v1.6.0)
+
+Rapid wheel input and reversals now scroll the filmstrip without snapping back. The toolbar has a rating stacks button. About offers opt-in verified updates. This release opens the original Luce code under GPLv3.
+
 ## [1.5.1](https://github.com/KyleFankx/Luce-Releases/releases/tag/v1.5.1)　·　2026-12-13
 
 首次提供公开下载。看图、评分和照片处理功能与 1.5.0 一致。
