@@ -1,42 +1,58 @@
-# Luce
+<h1 align="center">Luce</h1>
 
-**A Windows photo viewer for culling bursts**　·　[简体中文](README.md)　·　[Changes](CHANGELOG.md)
+<p align="center"><strong>A keyboard-first photo viewer for culling bursts on Windows</strong></p>
 
-Step through a shoot, zoom in on similar frames, then drag a stack of keepers into your delivery folder.
+<p align="center"><a href="https://github.com/KyleFankx/Luce-Releases/releases/download/v1.7.4/Luce-1.7.4-x64.msi">Installer · MSI</a>　·　<a href="https://github.com/KyleFankx/Luce-Releases/releases/download/v1.7.4/Luce.exe">Portable · EXE</a>　·　<a href="https://github.com/KyleFankx/Luce-Releases/releases/tag/v1.7.4">What’s new</a>　·　<a href="https://github.com/KyleFankx/Luce">Source</a>　·　<a href="README.md">简体中文</a></p>
 
-**[Download portable EXE · 20.5 MiB](https://github.com/KyleFankx/Luce-Releases/releases/download/v1.6.0/Luce.exe)**　·　**[Get the MSI installer · 11.7 MiB](https://github.com/KyleFankx/Luce-Releases/releases/download/v1.6.0/Luce-1.6.0-x64.msi)**
+<p align="center"><sub>v1.7.4　 /　 Windows 10 &amp; 11 x64　 /　 .NET Framework 4.8　 /　 Simplified Chinese interface</sub></p>
 
-Version 1.6.0 · Windows 10/11 x64 · .NET Framework 4.8 · Simplified Chinese interface
+Choose the **installer** (11.7 MiB) for a Start menu shortcut, or the **portable app** (20.6 MiB) to try Luce without installing it. Both have the same features.
 
-Choose one file. The EXE runs directly. The per-user MSI adds a Start menu entry. Both contain the same signed viewer. [Latest release](https://github.com/KyleFankx/Luce-Releases/releases/latest) · [SHA-256 checksums](https://github.com/KyleFankx/Luce-Releases/releases/download/v1.6.0/SHA256SUMS.txt)
+![The selected frame, a pedestrian with a red umbrella, above the filmstrip](screens/viewer.png)
 
-![Single image with filmstrip, rating and RGB histogram](screens/viewer.png)
+## Pick a frame from a burst
 
-## First pass
+Drop several folders onto one filmstrip. Step through with the arrow keys. Luce reads and decodes nearby photos in advance. If the card is slow, the image, filename and rating stay together until the next frame is ready.
 
-1. Drop files or folders together. Add more files with `Ctrl+A` or folders with `Ctrl+Shift+A`. Hover over the folder in the status bar for its full path.
-2. Step with `←` and `→`. Rate with `1–5` or clear with `0`. The frame stays put after a rating. Luce preloads 25 previews on either side by default. Set each side to 0–100 in [preferences](screens/preferences.png).
-3. Hold `Ctrl` and click thumbnails to compare up to six photos. Scroll over one image to zoom it, or hold `Ctrl` while scrolling to zoom together. `G` toggles histograms and `Shift+G` cycles channels.
-4. Click the layers icon next to HDR or press `Ctrl+Shift+G` to group the current filmstrip by rating. Drag a stack to Explorer to copy the photos and their existing sidecars. Keep both copies if filenames collide and check RAW/XMP pairing.
+| Compare the details | Copy your picks |
+| :--- | :--- |
+| ![Three frames side by side as a pedestrian steps into the light, each with its own histogram](screens/compare.png) | ![The current filmstrip grouped into one five-star pick and two four-star alternatives](screens/ratings.png) |
+| **Ctrl-click** thumbnails to compare up to six frames. Scroll to zoom one, or hold **Ctrl** and scroll to inspect the same spot across all frames. | Press **1–5** to rate or **0** to clear. Open rating stacks with **Ctrl+Shift+G** and drag a stack into a folder to copy the files and their XMP sidecars. |
 
-![Three frames in the comparison view](screens/compare.png)
+**Coming from 1.6.0?** You can now tune file preloading and full-resolution decoding separately. Press `Esc` to cancel queued steps and keep the frame on screen. Open a USB camera under This PC for read-only browsing. Use a card reader to rate files.
 
-**Back up originals before rating.** JPEG ratings update file metadata. RAW ratings use a same-stem XMP sidecar. The rating panel includes existing ratings on the current files.
+## Getting started
 
-![Drag a rating stack into a folder to copy it](screens/ratings.png)
+- **Add photos.** Use `Ctrl+A` for files and `Ctrl+Shift+A` for folders. Press `G` to toggle histograms, `Shift+G` to cycle channels or `F1` to customize shortcuts.
+- **Check RAW files.** Luce supports a range of Nikon, Sony, Canon and Fujifilm cameras. It prefers sensor data and labels embedded previews when used. Press `Ctrl+R` to switch when both are available. Display colors follow the monitor ICC profile.
+- **Ratings write to disk.** JPEG metadata changes preserve the compressed image data. RAW files use a same-stem `.xmp`. Other formats append `.xmp` to the full filename. Back up important files. When names collide across folders, check that RAW files and sidecars stay paired.
+- **JPEG export.** Press `Ctrl+S` to save an sRGB copy at the original dimensions, with adjustable quality and an optional size limit. Shooting metadata is stripped. RAW files are excluded.
+- **Optional AI review.** Everyday photo review stays local. Only after confirmation does Luce send the instructions and JPEG previews to the selected provider. Previews omit shooting metadata and measure at most 1536 pixels on the long edge. RAW files use embedded previews only. Visible content can still be sensitive. Provider fees may apply.
 
-## Preview and privacy
+## Installation and updates
 
-Nikon NEF/NRW, Sony ARW, Canon CR2/CR3 and Fujifilm RAF use camera previews first. `Ctrl+R` switches to RAW development. Results can differ from camera styles. Luce supports monitor ICC conversion and manual source color spaces. `F1` opens shortcuts.
+Uninstall the MSI through Windows Settings. Keep the portable app in a writable folder. Both store preferences in your user profile.
 
-Browsing is local. `Ctrl+S` exports full-dimension JPEG copies without shooting metadata. RAW files are excluded from compression. Starting optional AI review sends compressed previews and your instructions to your chosen service.
+Automatic updates are off by default. Enable **设置 → 关于 → 自动更新** (Settings → About → Automatic updates) to check GitHub at startup. Luce verifies the signed manifest and package SHA-256 before applying a completed download on normal exit. Users on 1.5.x need one manual upgrade.
 
-**Settings → About → Auto-update** is off by default. When enabled, Luce checks GitHub at launch, downloads a newer stable build, verifies the signed manifest and package hash, and applies it on normal exit. Switching it off discards a pending update. No pictures, file paths or AI credentials are sent to check for updates.
+KyleFankx signs these builds with a self-signed certificate. Windows may warn or block execution. Check the [file hashes](https://github.com/KyleFankx/Luce-Releases/releases/download/v1.7.4/SHA256SUMS.txt) and [certificate fingerprint](https://github.com/KyleFankx/Luce/blob/v1.7.4/docs/Build.md#signing). You do not need to install the certificate.
 
-## Before running
+<details>
+<summary>Verify your download</summary>
 
-KyleFankx self-signed the EXE and MSI. Windows may warn or block execution because this certificate is not publicly trusted. Check the file hash against the [checksum list](https://github.com/KyleFankx/Luce-Releases/releases/download/v1.6.0/SHA256SUMS.txt) and confirm the source. Keep security protections enabled. The [public certificate](https://github.com/KyleFankx/Luce-Releases/releases/download/v1.6.0/Luce.cer) is for inspection only.
+In PowerShell, run the command for your download and compare the result with its entry in SHA256SUMS.txt.
 
-[Application source](https://github.com/KyleFankx/Luce/tree/v1.6.0) · [Build instructions](https://github.com/KyleFankx/Luce/blob/v1.6.0/docs/Build.md). This download site's automatic archives contain the download site's documentation, license and screenshots. Choose EXE or MSI to run Luce.
+```powershell
+Get-FileHash .\Luce-1.7.4-x64.msi
+Get-FileHash .\Luce.exe
+```
 
-[GPL-3.0-only](LICENSE) · [Third-party notices](THIRD_PARTY.md)
+</details>
+
+[Download the matching source](https://github.com/KyleFankx/Luce-Releases/releases/download/v1.7.4/Luce-1.7.4-source.zip) for the app and build scripts. GitHub’s automatic source archives for this downloads repository contain only documentation, licenses and screenshots.
+
+---
+
+[Changelog](CHANGELOG.md)　·　[Shortcuts](https://github.com/KyleFankx/Luce/blob/v1.7.4/docs/Shortcuts.md)　·　[Build](https://github.com/KyleFankx/Luce/blob/v1.7.4/docs/Build.md)　·　[Testing and limitations](https://github.com/KyleFankx/Luce/blob/v1.7.4/docs/QA.md)　·　[Third-party notices](THIRD_PARTY.md)　·　[GPL-3.0-only](LICENSE)
+
+© 2026 KyleFankx · Original Luce code since 1.6.0 is available under GPLv3 without warranty. Third-party components retain their own licenses.

@@ -2,6 +2,17 @@
 
 [返回下载页](README.md)　·　[全部发布](https://github.com/KyleFankx/Luce-Releases/releases)
 
+## [1.7.4](https://github.com/KyleFankx/Luce-Releases/releases/tag/v1.7.4) · 2026-12-17
+
+- **逐张翻片**　下一张解码完成再切换，当前画面和星级同步保留。修复快速换向时漏片和暂停播放后仍前进的问题。按 `Esc` 可取消等待，停在当前照片。
+- **原图预渲染**　文件预加载与原图解码可分别设置，默认前后各 25 张。只有翻到相邻照片、等待超过约 450 毫秒时才显示细加载条。
+- **相机与 RAW**　在「打开文件夹」或「添加文件夹」中选择「此电脑」下的相机目录，即可只读浏览。RAW 优先解码原始数据，使用机内预览时会标明来源。
+- **色彩与评分**　优化大图 ICC 转换和 RAW、JPEG 混合浏览。修复多对象 XMP 可能读错星级的问题。批量应用 AI 建议前重新检查已有评分和拒片标记。
+
+Luce now waits for the next full-resolution frame before advancing. Tune preloading and decoding separately, browse supported USB cameras read-only, and switch between RAW development and the camera preview. This release also improves ICC conversion for large photos and protects existing ratings and XMP rejection flags.
+
+[全部修复记录](https://github.com/KyleFankx/Luce/blob/v1.7.4/CHANGELOG.md)　·　[测试与限制](https://github.com/KyleFankx/Luce/blob/v1.7.4/docs/QA.md)
+
 ## [1.6.0](https://github.com/KyleFankx/Luce-Releases/releases/tag/v1.6.0) · 2026-12-13
 
 - 修复胶片带快速滚动时丢步、反向回弹和高 DPI 下自动跳回选中照片的问题。
