@@ -2,6 +2,17 @@
 
 [返回下载页](README.md)　·　[全部发布](https://github.com/KyleFankx/Luce-Releases/releases)
 
+## [1.8.1](https://github.com/KyleFankx/Luce-Releases/releases/tag/v1.8.1) · 2026-12-23
+
+- 默认用 RAW 内嵌数据校正畸变、暗角。可在「设置 → 预览」关闭，照片信息列出实际应用项。缺失或不支持的项目会跳过，直方图随渲染结果更新。
+- 等图时忽略追加的方向键输入，松开长按即停。预加载、预渲染默认前后各 25 张，可设置缓存上限。资源充足时并行解码两张 RAW。
+- 拖动胶片带上沿调整尺寸，双击复位。底栏增加拍摄时间和曝光参数。
+- 新版仅检查并提示更新，点击红点前往 GitHub 手动下载。保留旧客户端读取的签名更新清单。
+
+Embedded RAW lens correction is on by default. View the applied corrections with **I**, or disable them in Settings → Preview. The viewer now drops repeated input during waits, supports a cache budget and parallel RAW decoding, and adds a resizable filmstrip and exposure readout. Updates are notification-only in this build.
+
+[验收与限制 · Tests and limitations](https://github.com/KyleFankx/Luce/blob/v1.8.1/docs/QA.md)
+
 ## [1.7.5](https://github.com/KyleFankx/Luce-Releases/releases/tag/v1.7.5) · 2026-12-20
 
 - 在单图和对比视图中，可将适屏照片直接拖到桌面、文件夹或支持文件拖放的软件。拖到文件夹时复制原文件，原片留在原处。
