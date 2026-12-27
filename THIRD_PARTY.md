@@ -17,3 +17,5 @@ Third-party terms apply separately. Open Settings → About in Luce to read the 
 This software is based in part on the work of the Independent JPEG Group. HarmonyOS Sans SC and Inter are bundled unmodified. Please keep the fonts and Microsoft runtime with the application.
 
 [返回下载页 / Downloads](README.md)
+
+Installer · [WiX Toolset 5.0.2](https://www.nuget.org/packages/wix/5.0.2) and [WiX UI 5.0.2](https://www.nuget.org/packages/WixToolset.UI.wixext/5.0.2) supply the MSI build tools and standard installation dialogs. © .NET Foundation and contributors. [MS-RL](https://licenses.nuget.org/MS-RL) · [Corresponding sources](https://github.com/wixtoolset/wix/tree/aa65968c419420d32e3e1b647aea0082f5ca5b78). The portable app does not require WiX.
