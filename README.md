@@ -2,9 +2,9 @@
 
 <p align="center"><strong>为连拍选片而设计的 Windows 看图工具</strong></p>
 
-<p align="center"><a href="https://github.com/KyleFankx/Luce-Releases/releases/download/v1.8.2/Luce-1.8.2-x64.msi">安装版 · MSI</a>　·　<a href="https://github.com/KyleFankx/Luce-Releases/releases/download/v1.8.2/Luce.exe">便携版 · EXE</a>　·　<a href="https://github.com/KyleFankx/Luce-Releases/releases/tag/v1.8.2">版本说明</a>　·　<a href="https://github.com/KyleFankx/Luce">源代码</a>　·　<a href="README.en.md">English</a></p>
+<p align="center"><a href="https://github.com/KyleFankx/Luce-Releases/releases/download/v1.8.3/Luce-1.8.3-x64.msi">安装版 · MSI</a>　·　<a href="https://github.com/KyleFankx/Luce-Releases/releases/download/v1.8.3/Luce.exe">便携版 · EXE</a>　·　<a href="https://github.com/KyleFankx/Luce-Releases/releases/tag/v1.8.3">版本说明</a>　·　<a href="https://github.com/KyleFankx/Luce">源代码</a>　·　<a href="README.en.md">English</a></p>
 
-<p align="center"><sub>v1.8.2　 /　 Windows 10 &amp; 11 x64　 /　 .NET Framework 4.8　 /　 简体中文界面</sub></p>
+<p align="center"><sub>v1.8.3　 /　 Windows 10 &amp; 11 x64　 /　 .NET Framework 4.8　 /　 简体中文界面</sub></p>
 
 日常使用，选 **安装版**（12.0 MiB），从开始菜单打开。想先试几组照片，选 **便携版**（20.6 MiB），下载后直接运行。两版功能相同。
 
@@ -19,9 +19,9 @@
 | ![三张连拍并排显示，行人从阴影走入阳光，每一帧都有独立直方图](screens/compare.png) | ![当前胶片带按星级分组，一张五星、两张四星](screens/ratings.png) |
 | 按住 **Ctrl** 点击缩略图，最多同时看六张。滚轮放大一张，按住 **Ctrl** 滚动可同步放大同一位置。 | 按 **1–5** 打星，**0** 清除。用 **Ctrl+Shift+G** 打开分组，把整组拖进目标文件夹。原片留在原处。 |
 
-**同一张照片，只翻一次**　在「设置 → 预览」开启「合并同名 JPG 和 RAW」。同一文件夹内唯一对应的一对原片共用一个位置。先看 JPG，需要看 RAW 时按 `Ctrl+J`，再按返回。两张原有评分不同也不会自动改写。按数字键打星时，Luce 同步更新 JPG 元数据和 RAW 的 XMP。
+**同一张照片，只翻一次**　在「设置 → 预览」开启「合并同名 JPG 和 RAW」。默认只配对同一文件夹内的照片。分卡拍摄时，打开「允许跨文件夹配对」，加入两个文件夹。同目录配对优先，跨目录只合并列表中同名 JPG 和 RAW 各一份的照片。先看 JPG，需要看 RAW 时按 `Ctrl+J`，再按返回。两张原有评分不同也不会自动改写。按数字键打星时，Luce 同步更新 JPG 元数据和 RAW 的 XMP。
 
-**选好再拖出**　按 `Ctrl+Shift+G`，选择「合并拖出」「仅 JPG」或「仅 RAW」。配对照片按 JPG 的星级归组，拖动整组会把已有的 RAW 评分文件一起带走。直接拖动配对照片也遵循格式选择，只复制照片。删除仅作用于当前显示的文件。
+**选好再拖出**　按 `Ctrl+Shift+G`，选择「合并拖出」「仅 JPG」或「仅 RAW」。配对照片按 JPG 的星级归组，拖动整组会把已有的 RAW 评分文件一起带走。直接拖动配对照片也遵循格式选择，只复制照片。「清零」经确认后清除该组评分，配对照片同步清除两份评分。删除仅作用于当前显示的文件。
 
 **安装位置可选**　双击 MSI，在「目标文件夹」点击「更改」，选择有写入权限的专用目录。安装成功后，向导会等待你点击「完成」。
 
@@ -52,7 +52,7 @@
 
 「设置 → 关于 → 自动检查更新」默认关闭。开启后，Luce 在启动时检查 GitHub 稳定版。发现新版本时，点击设置旁的红点前往发布页，手动下载。旧版若已开启自动更新，本次升级仍可能由旧版自动下载。
 
-本版由 KyleFankx 自签名，Windows 可能提示未知发布者或阻止运行。请核对 [SHA-256 校验值](https://github.com/KyleFankx/Luce-Releases/releases/download/v1.8.2/SHA256SUMS.txt) 和[证书指纹](https://github.com/KyleFankx/Luce/blob/v1.8.2/docs/Build.md#signing)，无需安装证书。
+本版由 KyleFankx 自签名，Windows 可能提示未知发布者或阻止运行。请核对 [SHA-256 校验值](https://github.com/KyleFankx/Luce-Releases/releases/download/v1.8.3/SHA256SUMS.txt) 和[证书指纹](https://github.com/KyleFankx/Luce/blob/v1.8.3/docs/Build.md#signing)，无需安装证书。
 
 <details>
 <summary>如何核对下载文件</summary>
@@ -60,16 +60,16 @@
 在下载目录打开 PowerShell，按下载的版本运行相应命令，将结果与校验文件中同名条目比较。
 
 ```powershell
-Get-FileHash .\Luce-1.8.2-x64.msi
+Get-FileHash .\Luce-1.8.3-x64.msi
 Get-FileHash .\Luce.exe
 ```
 
 </details>
 
-[本版完整源码](https://github.com/KyleFankx/Luce-Releases/releases/download/v1.8.2/Luce-1.8.2-source.zip) 包含程序与构建脚本。此下载仓库自动生成的 Source code 压缩包只包含文档、许可和截图。
+[本版完整源码](https://github.com/KyleFankx/Luce-Releases/releases/download/v1.8.3/Luce-1.8.3-source.zip) 包含程序与构建脚本。此下载仓库自动生成的 Source code 压缩包只包含文档、许可和截图。
 
 ---
 
-[更新记录](CHANGELOG.md)　·　[快捷键](https://github.com/KyleFankx/Luce/blob/v1.8.2/docs/Shortcuts.md)　·　[构建指南](https://github.com/KyleFankx/Luce/blob/v1.8.2/docs/Build.md)　·　[测试与限制](https://github.com/KyleFankx/Luce/blob/v1.8.2/docs/QA.md)　·　[第三方组件与字体](THIRD_PARTY.md)　·　[GPL-3.0-only](LICENSE)
+[更新记录](CHANGELOG.md)　·　[快捷键](https://github.com/KyleFankx/Luce/blob/v1.8.3/docs/Shortcuts.md)　·　[构建指南](https://github.com/KyleFankx/Luce/blob/v1.8.3/docs/Build.md)　·　[测试与限制](https://github.com/KyleFankx/Luce/blob/v1.8.3/docs/QA.md)　·　[第三方组件与字体](THIRD_PARTY.md)　·　[GPL-3.0-only](LICENSE)
 
 © 2026 KyleFankx · Luce 原创代码自 1.6.0 起按 GPLv3 发布，不附带担保。第三方组件沿用各自许可。

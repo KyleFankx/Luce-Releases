@@ -2,9 +2,9 @@
 
 <p align="center"><strong>A keyboard-first photo viewer for culling bursts on Windows</strong></p>
 
-<p align="center"><a href="https://github.com/KyleFankx/Luce-Releases/releases/download/v1.8.2/Luce-1.8.2-x64.msi">Installer · MSI</a>　·　<a href="https://github.com/KyleFankx/Luce-Releases/releases/download/v1.8.2/Luce.exe">Portable · EXE</a>　·　<a href="https://github.com/KyleFankx/Luce-Releases/releases/tag/v1.8.2">What’s new</a>　·　<a href="https://github.com/KyleFankx/Luce">Source</a>　·　<a href="README.md">简体中文</a></p>
+<p align="center"><a href="https://github.com/KyleFankx/Luce-Releases/releases/download/v1.8.3/Luce-1.8.3-x64.msi">Installer · MSI</a>　·　<a href="https://github.com/KyleFankx/Luce-Releases/releases/download/v1.8.3/Luce.exe">Portable · EXE</a>　·　<a href="https://github.com/KyleFankx/Luce-Releases/releases/tag/v1.8.3">What’s new</a>　·　<a href="https://github.com/KyleFankx/Luce">Source</a>　·　<a href="README.md">简体中文</a></p>
 
-<p align="center"><sub>v1.8.2　 /　 Windows 10 &amp; 11 x64　 /　 .NET Framework 4.8　 /　 Simplified Chinese interface</sub></p>
+<p align="center"><sub>v1.8.3　 /　 Windows 10 &amp; 11 x64　 /　 .NET Framework 4.8　 /　 Simplified Chinese interface</sub></p>
 
 Choose the **installer** (12.0 MiB) for a Start menu shortcut, or the **portable app** (20.6 MiB) to try Luce without installing it. Both have the same features.
 
@@ -19,9 +19,9 @@ Choose the **installer** (12.0 MiB) for a Start menu shortcut, or the **portable
 | ![Three frames side by side as a pedestrian steps into the light, each with its own histogram](screens/compare.png) | ![The current filmstrip grouped into one five-star pick and two four-star alternatives](screens/ratings.png) |
 | **Ctrl-click** thumbnails to compare up to six frames. Scroll to zoom one, or hold **Ctrl** and scroll to inspect the same spot across all frames. | Press **1–5** to rate or **0** to clear. Open rating stacks with **Ctrl+Shift+G** and drag a stack into a folder to copy the files and their XMP sidecars. |
 
-**One exposure, one frame.** Enable JPG + RAW pairing under Settings → Preview. Luce pairs one JPEG and one RAW with the same stem in the same folder. Browse JPEGs first and press `Ctrl+J` to switch to RAW or back. Pairing preserves existing ratings. A new rating updates JPEG metadata and the RAW sidecar together.
+**One exposure, one frame.** Enable JPG + RAW pairing under Settings → Preview. Luce pairs one JPEG and one RAW with the same stem in the same folder by default. Enable cross-folder pairing for separate cards. Local pairs take priority and only unique matches across the open list qualify. Browse JPEGs first and press `Ctrl+J` to switch to RAW or back. Pairing preserves existing ratings. A new rating updates JPEG metadata and the RAW sidecar together.
 
-**Choose which files to copy.** Open rating stacks with `Ctrl+Shift+G` and select both formats, JPEG only or RAW only. Pairs use the JPEG rating. Drag a stack to include existing RAW sidecars, or drag a pair directly for photos only. Delete affects only the displayed file.
+**Choose which files to copy.** Open rating stacks with `Ctrl+Shift+G` and select both formats, JPEG only or RAW only. Pairs use the JPEG rating. Drag a stack to include existing RAW sidecars, or drag a pair directly for photos only. Confirm Clear to reset the entire stack, including both members of each pair. Delete affects only the displayed file.
 
 **Choose your installation folder.** Double-click the MSI and select 更改 on the destination page. Choose a writable folder dedicated to Luce. The installer waits for you to click 完成 after success.
 
@@ -50,9 +50,9 @@ Choose the **installer** (12.0 MiB) for a Start menu shortcut, or the **portable
 
 Uninstall the MSI through Windows Settings. Keep the portable app in a writable folder. Both store preferences in your user profile.
 
-In 1.8.2, **设置 → 关于 → 自动检查更新** (Settings → About → Check for updates) is off by default. If enabled, Luce checks GitHub at startup. Click the red dot by Settings to open the release page and choose a download. Earlier versions with automatic updates enabled may still download this upgrade.
+In 1.8.3, **设置 → 关于 → 自动检查更新** (Settings → About → Check for updates) is off by default. If enabled, Luce checks GitHub at startup. Click the red dot by Settings to open the release page and choose a download. Earlier versions with automatic updates enabled may still download this upgrade.
 
-KyleFankx signs these builds with a self-signed certificate. Windows may warn or block execution. Check the [file hashes](https://github.com/KyleFankx/Luce-Releases/releases/download/v1.8.2/SHA256SUMS.txt) and [certificate fingerprint](https://github.com/KyleFankx/Luce/blob/v1.8.2/docs/Build.md#signing). You do not need to install the certificate.
+KyleFankx signs these builds with a self-signed certificate. Windows may warn or block execution. Check the [file hashes](https://github.com/KyleFankx/Luce-Releases/releases/download/v1.8.3/SHA256SUMS.txt) and [certificate fingerprint](https://github.com/KyleFankx/Luce/blob/v1.8.3/docs/Build.md#signing). You do not need to install the certificate.
 
 <details>
 <summary>Verify your download</summary>
@@ -60,16 +60,16 @@ KyleFankx signs these builds with a self-signed certificate. Windows may warn or
 In PowerShell, run the command for your download and compare the result with its entry in SHA256SUMS.txt.
 
 ```powershell
-Get-FileHash .\Luce-1.8.2-x64.msi
+Get-FileHash .\Luce-1.8.3-x64.msi
 Get-FileHash .\Luce.exe
 ```
 
 </details>
 
-[Download the matching source](https://github.com/KyleFankx/Luce-Releases/releases/download/v1.8.2/Luce-1.8.2-source.zip) for the app and build scripts. GitHub’s automatic source archives for this downloads repository contain only documentation, licenses and screenshots.
+[Download the matching source](https://github.com/KyleFankx/Luce-Releases/releases/download/v1.8.3/Luce-1.8.3-source.zip) for the app and build scripts. GitHub’s automatic source archives for this downloads repository contain only documentation, licenses and screenshots.
 
 ---
 
-[Changelog](CHANGELOG.md)　·　[Shortcuts](https://github.com/KyleFankx/Luce/blob/v1.8.2/docs/Shortcuts.md)　·　[Build](https://github.com/KyleFankx/Luce/blob/v1.8.2/docs/Build.md)　·　[Testing and limitations](https://github.com/KyleFankx/Luce/blob/v1.8.2/docs/QA.md)　·　[Third-party notices](THIRD_PARTY.md)　·　[GPL-3.0-only](LICENSE)
+[Changelog](CHANGELOG.md)　·　[Shortcuts](https://github.com/KyleFankx/Luce/blob/v1.8.3/docs/Shortcuts.md)　·　[Build](https://github.com/KyleFankx/Luce/blob/v1.8.3/docs/Build.md)　·　[Testing and limitations](https://github.com/KyleFankx/Luce/blob/v1.8.3/docs/QA.md)　·　[Third-party notices](THIRD_PARTY.md)　·　[GPL-3.0-only](LICENSE)
 
 © 2026 KyleFankx · Original Luce code since 1.6.0 is available under GPLv3 without warranty. Third-party components retain their own licenses.
